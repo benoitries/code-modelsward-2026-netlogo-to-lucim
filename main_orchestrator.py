@@ -34,14 +34,14 @@ except ImportError as e:
         f"Please install it with: pip install \"google-adk>=1.12.0\""
     ) from e
 
-from utils_config_constants import DEFAULT_MODEL, DEFAULT_MAX_AUDIT, DEFAULT_AUDIT_MODE, AUDIT_MODE_OPTIONS, ensure_directories
-from utils_orchestrator_ui import OrchestratorUI
-from utils_orchestrator_fileio import OrchestratorFileIO
-from utils_orchestrator_v3_init import initialize_v3_orchestrator_components
-from utils_orchestrator_v3_agent_config import update_agent_configs
-from utils_orchestrator_v3_run import run_orchestrator_v3
-from utils_orchestrator_v3_process import process_netlogo_file_v3_adk as _process_file
-from utils_adk_step_agent import ADKStepAgent
+from utils.misc.utils_config_constants import DEFAULT_MODEL, DEFAULT_MAX_AUDIT, DEFAULT_AUDIT_MODE, AUDIT_MODE_OPTIONS, ensure_directories
+from utils.orchestrator.utils_orchestrator_ui import OrchestratorUI
+from utils.orchestrator.utils_orchestrator_fileio import OrchestratorFileIO
+from utils.orchestrator.utils_orchestrator_v3_init import initialize_v3_orchestrator_components
+from utils.orchestrator.utils_orchestrator_v3_agent_config import update_agent_configs
+from utils.orchestrator.utils_orchestrator_v3_run import run_orchestrator_v3
+from utils.orchestrator.utils_orchestrator_v3_process import process_netlogo_file_v3_adk as _process_file
+from utils.adk.utils_adk_step_agent import ADKStepAgent
 
 # Ensure all directories exist
 ensure_directories()
@@ -89,5 +89,5 @@ class NetLogoOrchestratorPersonaV3ADK:
 
 if __name__ == "__main__":
     import asyncio
-    from utils_orchestrator_v3_main import main
+    from utils.orchestrator.utils_orchestrator_v3_main import main
     asyncio.run(main())
