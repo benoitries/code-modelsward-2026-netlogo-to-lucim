@@ -1,0 +1,12 @@
+# Python 3.11+ required
+google-adk>=1.12.0
+google-genai>=1.0.0
+litellm>=1.79.3
+openai>=2,<3
+pathlib2>=2.3.7
+python-dotenv>=1.2.1
+tiktoken>=0.7,<1
+typing-extensions>=4.0.0
+# Native tokenizers for Mistral and Llama models (for accurate token counting in logs)
+transformers>=4.30.0
+sentencepiece>=0.1.99
