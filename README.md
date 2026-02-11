@@ -139,17 +139,3 @@ Official license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
 If you use this project in your research, please cite the related peer-reviewed paper:
 Benoit Ries, Nicolas Guelfi, Tiago Sousa, "Towards Model Compliance using Generative Agents: A NetLogo to Sequence Diagrams Experiment", Proceedings of the 14th International Conference on Model-Based Software and Systems Engineering (MODELSWARD 2026), Marbella, Spain, March 2026.
 
-```bibtex
-@inproceedings{ries2026towards,
-  title={Towards Model Compliance using Generative Agents: A NetLogo to Sequence Diagrams Experiment},
-  author={Ries, Benoit and Guelfi, Nicolas and Sousa, Tiago},
-  booktitle={Proceedings of the 14th International Conference on Model-Based Software and Systems Engineering (MODELSWARD 2026)},
-  pages={100-100},
-  year={2026},
-  organization={Springer}
-}
-  booktitle={ModelsWard 2026},
-  year={2026}
-}
-```
-
